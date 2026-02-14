@@ -1,0 +1,37 @@
+SAMPLE TEXT FILE
+
+1. Basic Information
+
+Name: Amitesh Yadav Role: Engineering Student Language: English / Hindi
+
+2. Random Paragraph
+
+This is a sample text file created for testing purposes. It contains
+multiple types of content including lists, numbers, symbols, and
+structured sections.
+
+3. Number List
+
+-   10
+-   20
+-   30
+-   40
+-   50
+
+4. Programming Example (Python)
+
+def greet(name): return f”Hello, {name}!”
+
+print(greet(“World”))
+
+5. Symbols
+
+! @ # $ % ^ & * ( ) _ + - = { } [ ] : ; ” ’ < > , . ? /
+
+6. Table-like Data
+
+ID Name Marks 1 Amitesh 88 2 Rahul 76 3 Priya 91
+
+7. Quote
+
+“Discipline beats motivation.”
